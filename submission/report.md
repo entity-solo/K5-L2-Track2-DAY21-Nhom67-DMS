@@ -1,7 +1,7 @@
 # Báo cáo Day 21 — DMS · Nhóm 67
 
-**Thành viên A (nhóm trưởng)** · Lớp K5 L2, Track 2
-**Repo:** `K5-L2-Track2-DAY21-Nhom67-DMS` · **Guideline:** `dms-lab-v1.1`
+**Thành viên A (nhóm trưởng)** · Lớp K5 L2B, Track 2
+**Repo:** `K5-L2B-Track2-DAY21-Nhom67-DMS` · **Guideline:** `dms-lab-v1.1`
 
 ## 1. Phân công và dữ liệu
 

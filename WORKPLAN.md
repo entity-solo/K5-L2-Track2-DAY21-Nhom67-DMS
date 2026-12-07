@@ -1,6 +1,6 @@
 # Phân công Day 21 — DMS (nhóm 4 người)
 
-Repo nhóm: `K5-L2-Track2-DAY21-Nhom67-DMS` · Lớp L2 · Nhóm 67
+Repo nhóm: `K5-L2B-Track2-DAY21-Nhom67-DMS` · Lớp L2B · Nhóm 67
 Dùng **mã thành viên A/B/C/D** trong repo public, không ghi tên thật; username GitHub chỉ để phối hợp trong nhóm.
 
 ## 0. Gói dữ liệu `day21-g03-package.zip`

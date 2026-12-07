@@ -1,6 +1,6 @@
 # Day 21 — DMS · Nhóm 67
 
-**Lớp:** K5 L2 · **Track:** 2 · **Repo:** `K5-L2-Track2-DAY21-Nhom67-DMS`
+**Lớp:** K5 L2B · **Track:** 2 · **Repo:** `K5-L2B-Track2-DAY21-Nhom67-DMS`
 
 ## Thành viên
 
