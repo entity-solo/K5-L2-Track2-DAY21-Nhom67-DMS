@@ -135,7 +135,7 @@ Theo [CHECKPOINTS.md](CHECKPOINTS.md): `0 FAIL` + `[PASS] CVAT auth` → đủ 6
 | 2 ZIP c3 (`state` + `landmark`) | **thiếu** — máy/CVAT local không có task c3 | C |
 | Phân xử A vs D | chờ B: 29 frame `yawn` vs `other_open`, 48 frame `gaze=unknown` vs `road`; ghi quyết định vào `qc/review_log.csv` | B |
 | `qc_input_before/after.yaml`, `qc_form.csv`, `qc_summary.json` | chờ đủ c3 | C + B |
-| `report.md`, `submission/README.md` | chưa viết (sẽ dùng số liệu sau khi gộp đủ) | A |
+| `report.md`, `submission/README.md` | **đã viết** (chỉ dùng mã A/B/C/D; số liệu c1+c2+D; sẽ cập nhật c3 sau khi C gửi) | A |
 | Tag `day21-submission` | **chưa tạo** — tag là bản chấm, chỉ tag khi đủ 6+6+2 ZIP và QC xong | A |
 
 **Lưu ý:** `submission/normalized/` và `submission/qc/before|after/` hiện chỉ phản ánh c1 + c2; phải chạy lại `normalize`/`check` sau khi C gửi c3. Không tạo tag trước khi đủ dữ liệu.
