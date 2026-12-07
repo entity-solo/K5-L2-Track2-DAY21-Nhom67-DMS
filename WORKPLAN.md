@@ -3,6 +3,32 @@
 Repo nhóm: `K5-L2-Track2-DAY21-Nhom67-DMS` · Lớp L2 · Nhóm 67
 Dùng **mã thành viên A/B/C/D** trong repo public, không ghi tên thật hay handle cá nhân.
 
+## 0. Gói dữ liệu `day21-g03-package.zip`
+
+Giải nén ở gốc repo (tạo `data/manifests/`, `data/prepared/`). `data/` đã bị Git ignore — **không commit ảnh/video/gói đề**; mỗi thành viên tự nhận gói qua kênh riêng của nhóm và giải nén trên máy mình.
+
+Thông tin chung:
+
+- `driver_id` cho cả 3 clip: **`drv-g03`**
+- Đường dẫn ảnh thật: `data/prepared/anchors/g03-c{1,2,3}r_lapa_*.jpg`; `face_uid` = `<clip_id>-drv` (ví dụ `g03-c1r-drv`)
+- Video: 640×480, 30 fps, 480 frame (16 s), CFR
+
+| Clip | Task state | Task landmark | Kịch bản | Điểm khó chính |
+|---|---|---|---|---|
+| `g03-c1` | `day21-g03-state-g03-c1` | `day21-g03-landmark-g03-c1` | fatigue (`synthetic_rgb`) | `eyes_closed` đầu clip, `yawn` ~giây 5; anchor frame 191 một mắt half/một mắt open → `eye=unknown` + `review_reason=asymmetric` |
+| `g03-c2` | `day21-g03-state-g03-c2` | `day21-g03-landmark-g03-c2` | distraction (`simulated_gray`) | điện thoại xuất hiện (anchor frame 120) → `gaze=phone`, `phone_event` ≥30 frame; không gọi là NIR |
+| `g03-c3` | `day21-g03-state-g03-c3` | `day21-g03-landmark-g03-c3` | occlusion (`synthetic_rgb`) | tay che mắt, kính râm, khẩu trang cuối clip → `occluded`/`unknown` + `review_reason`, landmark điểm `outside` + `visibility_reason` |
+
+Anchor tổng hợp (3 ảnh/clip, đều là ca khó): c1 `f00028` (mắt nhắm), `f00081` (mắt nhắm), `f00191` (bất đối xứng); c2 `f00120` (cầm điện thoại), `f00216`, `f00261`; c3 `f00178` (tay che mắt), `f00233` (kính râm), `f00319` (khẩu trang).
+
+Ảnh thật LaPa — chỉ gán **một mặt** gần tâm ghi trong `data/README_day21-g03.md`:
+
+| Ảnh | Task | Tâm mặt (px) | Rộng ~px | Ca khó |
+|---|---|---|---|---|
+| `g03-c1r_lapa_8604096936_0.jpg` | landmark c1 | (740, 800) | 460 | mặt quay nghiêng, ảnh có người thứ hai bên trái — không gán người đó |
+| `g03-c2r_lapa_11895262983_1.jpg` | landmark c2 | (370, 442) | 286 | kính râm + tóc che trán/lông mày |
+| `g03-c3r_lapa_6590115311_3.jpg` | landmark c3 | (296, 393) | 247 | há miệng/cười mạnh, điểm môi trong khó |
+
 ## 1. Vai và việc
 
 | Mã | Vai chính | Việc cụ thể | Sản phẩm bàn giao |
