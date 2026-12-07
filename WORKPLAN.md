@@ -112,7 +112,7 @@ Theo [CHECKPOINTS.md](CHECKPOINTS.md): `0 FAIL` + `[PASS] CVAT auth` → đủ 6
 
 ## 7. Tình trạng repo — cập nhật 07/12/2026
 
-**Commit hiện tại:** `a38d1c3` trên `main`, đã push, working tree sạch.
+**Trạng thái:** `main` đã push; commit mới nhất xem `git log -1`. Working tree sạch sau mỗi lần cập nhật.
 
 ### Đã xong
 
@@ -124,16 +124,17 @@ Theo [CHECKPOINTS.md](CHECKPOINTS.md): `0 FAIL` + `[PASS] CVAT auth` → đủ 6
 | ZIP c1 | `exports/before` + `exports/after`, đã bỏ email/username, chỉ có `annotations.xml` |
 | ZIP c2 | B đã push (commit `9c2de2b`); đã gộp vào `submission/exports/before|after` và làm sạch PII |
 | Gộp c1 + c2 | before: 10 flag (8 error + 2 review) → after: **0 error, 3 review** (1 `EVENT_DURATION` pending c1, 2 `VISIBILITY_MIN` c2 đã triage `false_positive`) |
-| `submission/` | `manifest/`, `normalized/` (960 state, 3 event, 400 landmark, 8 face), `qc/before/`, `qc/after/`, `qc/review_log.csv` (11 dòng, 5 rule, đủ decision + evidence) |
+| ZIP `c1-r2` (D) | D đã push 2 ZIP vào `submission/exports/overlap/`; đã làm sạch PII; normalize: 480 state, 2 event, 150 landmark, 3 face; check: **0 error, 1 review** (`EVENT_DURATION` pending, giống A) |
+| `compare --intersect` | `qc/agreement.json`: event F1 **1.0**; landmark **150/150**, NME **0.0060**; state eye **1.0**, head **1.0**, gaze **1.0**, mouth **0.9396**; `frame_error_rate=16.04%` (77/480, chủ yếu 48 frame `gaze=unknown` của A + 29 frame A gọi `yawn`, D gọi `other_open`) |
+| `submission/` | `manifest/`, `normalized/` (960 state, 3 event, 400 landmark, 8 face), `qc/before/`, `qc/after/`, `qc/agreement.json`, `qc/review_log.csv` (11 dòng, 5 rule, đủ decision + evidence) |
 
 ### Còn thiếu
 
 | Hạng mục | Trạng thái | Phụ trách |
 |---|---|---|
 | 2 ZIP c3 (`state` + `landmark`) | **thiếu** — máy/CVAT local không có task c3 | C |
-| 2 ZIP `c1-r2` (`overlap`) | **thiếu** | D |
-| `compare --intersect` → `qc/agreement.json` | chờ ZIP overlap | C |
-| `qc_input_before/after.yaml`, `qc_form.csv`, `qc_summary.json` | chờ đủ c3 + r2 | C + B |
+| Phân xử A vs D | chờ B: 29 frame `yawn` vs `other_open`, 48 frame `gaze=unknown` vs `road`; ghi quyết định vào `qc/review_log.csv` | B |
+| `qc_input_before/after.yaml`, `qc_form.csv`, `qc_summary.json` | chờ đủ c3 | C + B |
 | `report.md`, `submission/README.md` | chưa viết (sẽ dùng số liệu sau khi gộp đủ) | A |
 | Tag `day21-submission` | **chưa tạo** — tag là bản chấm, chỉ tag khi đủ 6+6+2 ZIP và QC xong | A |
 
