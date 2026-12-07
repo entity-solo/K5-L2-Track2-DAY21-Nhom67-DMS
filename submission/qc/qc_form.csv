@@ -14,7 +14,7 @@ B,B4,g03-c1,,pass,,3 EVENT_STATE_CONFLICT fixed; 0 missed/extra,A,2026-12-07,1cd
 B,B5,g03-c1,,pass,,0 EVENT_OVERLAP,A,2026-12-07,1cd8a9d3deb2
 B,B6,g03-c1,,pass,EVENT_DURATION-e86fe7f212,partial_end 466-479 reviewed false_positive (clip boundary),A,2026-12-07,1cd8a9d3deb2
 B,B7,g03-c1,,pass,,events.csv matches export; dms-lab-v1.1,A,2026-12-07,1cd8a9d3deb2
-A,A6,g03-c1r,,pass,BAD_GROUP-b132251fd5,LaPa 50/50 IDs incl. eyebrows p0-9; 7 clusters; group 4,A,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c1r,,pass,BAD_GROUP-b132251fd5,"LaPa 50/50 IDs (7 clusters, group 4); 3 occluded p14/p30/p42 reason=pose",A,2026-12-07,1cd8a9d3deb2
 A,A7,g03-c1r,,pass,,"central female face (740,800); overlay verified",A,2026-12-07,1cd8a9d3deb2
 A,A8,g03-c1r,,pass,,"role=driver, face_uid=g03-c1r-drv, LaPa teaching licence",A,2026-12-07,1cd8a9d3deb2
 A,A1,g03-c2,,pass,,480/480 rows; 0 errors in reports/after,B,2026-12-07,1cd8a9d3deb2

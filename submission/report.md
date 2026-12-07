@@ -11,7 +11,7 @@ Dữ liệu cuối: **3 clip video × 480 frame = 1440 state frame**, **5 event*
 
 ## 2. Ca khó
 
-**c1 (A).** Frame 7–16 bị gán `eye_left=closed` do nối suy từ blink trước; thực tế cả hai mắt mở, sửa `eye_left=open`. Đoạn `mouth=yawn` bị kéo 68–154; ngáp thật chỉ 126–154 = **29 frame < 30**, nên thu hẹp và giữ `yawn_event=false`. Frame 466–479 mắt nhắm 14 frame sát cuối clip: đặt `eyes_closed_event=true`, run chạm biên nên tool ghi `pending` (`partial_end`) và thêm `review_reason=partial_event`; không tính là positive. Ảnh LaPa có 2 người, chỉ gán mặt nữ ở tâm (740, 800), đủ 50 điểm và `face_uid=g03-c1r-drv`.
+**c1 (A).** Frame 7–16 bị gán `eye_left=closed` do nối suy từ blink trước; thực tế cả hai mắt mở, sửa `eye_left=open`. Đoạn `mouth=yawn` bị kéo 68–154; ngáp thật chỉ 126–154 = **29 frame < 30**, nên thu hẹp và giữ `yawn_event=false`. Frame 466–479 mắt nhắm 14 frame sát cuối clip: đặt `eyes_closed_event=true`, run chạm biên nên tool ghi `pending` (`partial_end`) và thêm `review_reason=partial_event`; không tính là positive. Ảnh LaPa có 2 người, chỉ gán mặt nữ ở tâm (740, 800), đủ 50 điểm và `face_uid=g03-c1r-drv`; 3 điểm bị che do pose (p14, p30, p42) đặt `visibility_reason=pose`.
 
 **c3 (C).** Blur 21–29; tay che mắt 174–192; kính râm 228–254; khẩu trang 296–329 và 360–394 — các vùng này để `occluded`/`unknown` kèm `review_reason`. Ngáp 55–84 = 30 frame nên `yawn_event=true`; closure 125–139 = 15 frame < 16 nên `false`; closure 472–479 = 8 frame sát cuối clip nên `pending`. Ảnh `g03-c3r` (LaPa) gán mặt trung tâm, đủ 50 điểm.
 

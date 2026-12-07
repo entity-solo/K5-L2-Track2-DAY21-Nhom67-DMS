@@ -112,7 +112,7 @@
   "inputs": [
     {
       "source": "day21-g03-landmark-g03-c1.zip!annotations.xml",
-      "sha256": "4a9e8064087a8a56756fc8d1f5507d62aa5e9faa65871cabdeefe43ac6f454e0",
+      "sha256": "3586a71671d1b6f24686fa6e26fdf7b9fa2a6b229d012d397392851453d7836e",
       "kind": "images",
       "task_id": 43,
       "job_id": null,

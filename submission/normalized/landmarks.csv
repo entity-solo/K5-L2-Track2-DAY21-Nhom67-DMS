@@ -168,14 +168,14 @@ g03-c1r,0,g03-c1r-drv,driver,4,moingoai,38,592.58,931.59,visible,none,3:2,g03-c1
 g03-c1r,0,g03-c1r-drv,driver,4,moingoai,39,577.04,926.06,visible,none,3:2,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,moingoai,40,562.19,921.17,visible,none,3:2,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,moingoai,41,558.49,897.33,visible,none,3:2,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
-g03-c1r,0,g03-c1r-drv,driver,4,moingoai,30,566.15,853.24,occluded,none,3:2,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
+g03-c1r,0,g03-c1r-drv,driver,4,moingoai,30,566.15,853.24,occluded,pose,3:2,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,moingoai,31,566.4,839.27,visible,none,3:2,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,moingoai,33,588.19,836.15,visible,none,3:2,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,songmui,10,602.57,628.49,visible,none,3:3,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,songmui,11,576.65,673.11,visible,none,3:3,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,songmui,12,555.05,714.85,visible,none,3:3,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,songmui,13,540.64,769.62,visible,none,3:3,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
-g03-c1r,0,g03-c1r-drv,driver,4,mattrai,14,548.67,630.07,occluded,none,3:4,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
+g03-c1r,0,g03-c1r-drv,driver,4,mattrai,14,548.67,630.07,occluded,pose,3:4,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,mattrai,15,545.23,611.07,visible,none,3:4,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,mattrai,16,555.51,606.42,visible,none,3:4,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,mattrai,17,566.99,613.07,visible,none,3:4,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
@@ -191,7 +191,7 @@ g03-c1r,0,g03-c1r-drv,driver,4,matphai,26,776.43,679.71,visible,none,3:5,g03-c1r
 g03-c1r,0,g03-c1r-drv,driver,4,matphai,27,749.69,687.62,visible,none,3:5,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,matphai,28,715.45,684.83,visible,none,3:5,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,matphai,29,689.95,672.68,visible,none,3:5,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
-g03-c1r,0,g03-c1r-drv,driver,4,moitrong,42,565.92,853.1,occluded,none,3:6,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
+g03-c1r,0,g03-c1r-drv,driver,4,moitrong,42,565.92,853.1,occluded,pose,3:6,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,moitrong,43,576.18,843.13,visible,none,3:6,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,moitrong,44,596.42,849.74,visible,none,3:6,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564
 g03-c1r,0,g03-c1r-drv,driver,4,moitrong,45,652.02,855.5,visible,none,3:6,g03-c1r_lapa_8604096936_0.jpg,43,1462,1564

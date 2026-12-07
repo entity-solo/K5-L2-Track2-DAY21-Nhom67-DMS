@@ -196,3 +196,13 @@ review_log statuses, one root cause → several flags, link caveat) and ends wit
 at in CVAT, usual fix) for the rules present. Every rule in `RULES` has help text (unit test). Rendered from
 `demo rehearse --mode offline` and checked in headless Chrome; samples in `examples/demo_offline/report_*.html`.
 Tests: 81 passed, 1 skipped; demo rehearse offline PASS.
+
+## Final submission audit (2026-12-08, Windows)
+
+| Check | Result |
+|---|---|
+| `python -m dms_lab preflight --cvat off` | 24 checks, 0 FAIL, 0 WARN |
+| `python -m pytest -q` | 84 passed, 1 skipped |
+| `python -m dms_lab demo rehearse --mode offline` | PASS |
+| `normalize` / `check` / `compare` on `submission/exports/after` | 1440 states, 5 events, 600 landmarks, 12 faces; after **0 error / 5 review**; event F1 **1.0**, landmark **150/150**, NME **0.0060** |
+| Reproducibility | `states/events/landmarks/faces/unknown.csv` and check outputs byte-identical on rerun; `normalization_report.json` differs only in platform path separators; `agreement.json` byte-identical with `work/after` / `work/overlap` |
