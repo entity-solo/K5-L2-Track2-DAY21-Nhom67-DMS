@@ -109,3 +109,33 @@ Trước khi commit: kiểm ZIP chỉ có annotations, bỏ email/tên thật tr
 ## 6. Mốc tự kiểm
 
 Theo [CHECKPOINTS.md](CHECKPOINTS.md): `0 FAIL` + `[PASS] CVAT auth` → đủ 6 ZIP trước → `reports/before/` đủ 3 clip + 12 ảnh → ≥3 dòng review có quyết định và bằng chứng → `qc/agreement.json` chỉ đo c1 và ảnh chung → tag trỏ đúng commit đã nộp.
+
+## 7. Tình trạng repo — cập nhật 07/12/2026
+
+**Trạng thái:** `main` đã push; commit mới nhất xem `git log -1`. Working tree sạch sau mỗi lần cập nhật.
+
+### Đã xong
+
+| Hạng mục | Kết quả |
+|---|---|
+| Preflight | 29 check, 0 FAIL, 1 WARN (CVAT 2.83.1 so với bản lab 2.75.1) |
+| c1 state (task 42) | Sửa 4 lỗi: `eye` 7–16, `yawn` 68–154 → 126–154 (29 frame < 30 nên `yawn_event=false`), `eyes_closed_event` 0–17 = false, 466–479 = true + `review_reason=partial_event`; check: **0 error**, 1 review pending |
+| c1 landmark (task 43) | 4 ảnh × 50/50 điểm = 200; 4 face box `role=driver`; `face_uid` `g03-c1-drv` (3 ảnh) / `g03-c1r-drv` (LaPa); group face + 7 skeleton = 1–4; **0 error** |
+| ZIP c1 | `exports/before` + `exports/after`, đã bỏ email/username, chỉ có `annotations.xml` |
+| ZIP c2 | B đã push (commit `9c2de2b`); đã gộp vào `submission/exports/before|after` và làm sạch PII |
+| Gộp c1 + c2 | before: 10 flag (8 error + 2 review) → after: **0 error, 3 review** (1 `EVENT_DURATION` pending c1, 2 `VISIBILITY_MIN` c2 đã triage `false_positive`) |
+| ZIP `c1-r2` (D) | D đã push 2 ZIP vào `submission/exports/overlap/`; đã làm sạch PII; normalize: 480 state, 2 event, 150 landmark, 3 face; check: **0 error, 1 review** (`EVENT_DURATION` pending, giống A) |
+| `compare --intersect` | `qc/agreement.json`: event F1 **1.0**; landmark **150/150**, NME **0.0060**; state eye **1.0**, head **1.0**, gaze **1.0**, mouth **0.9396**; `frame_error_rate=16.04%` (77/480, chủ yếu 48 frame `gaze=unknown` của A + 29 frame A gọi `yawn`, D gọi `other_open`) |
+| `submission/` | `manifest/`, `normalized/` (960 state, 3 event, 400 landmark, 8 face), `qc/before/`, `qc/after/`, `qc/agreement.json`, `qc/review_log.csv` (11 dòng, 5 rule, đủ decision + evidence) |
+
+### Còn thiếu
+
+| Hạng mục | Trạng thái | Phụ trách |
+|---|---|---|
+| 2 ZIP c3 (`state` + `landmark`) | **thiếu** — máy/CVAT local không có task c3 | C |
+| Phân xử A vs D | chờ B: 29 frame `yawn` vs `other_open`, 48 frame `gaze=unknown` vs `road`; ghi quyết định vào `qc/review_log.csv` | B |
+| `qc_input_before/after.yaml`, `qc_form.csv`, `qc_summary.json` | chờ đủ c3 | C + B |
+| `report.md`, `submission/README.md` | **đã viết** (chỉ dùng mã A/B/C/D; số liệu c1+c2+D; sẽ cập nhật c3 sau khi C gửi) | A |
+| Tag `day21-submission` | **chưa tạo** — tag là bản chấm, chỉ tag khi đủ 6+6+2 ZIP và QC xong | A |
+
+**Lưu ý:** `submission/normalized/` và `submission/qc/before|after/` hiện chỉ phản ánh c1 + c2; phải chạy lại `normalize`/`check` sau khi C gửi c3. Không tạo tag trước khi đủ dữ liệu.

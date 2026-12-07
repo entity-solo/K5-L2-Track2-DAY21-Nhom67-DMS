@@ -29,16 +29,28 @@
       "VISIBILITY_MIN"
     ],
     "guideline_version": "dms-lab-v1.1",
+<<<<<<< HEAD
     "annotation_version": "4cf804307947,d8d7480e23c8",
     "by_modality": {
       "synthetic_rgb": 2
     },
     "by_scenario": {
       "occlusion": 2
+=======
+    "annotation_version": "1510d0eec491,37abf5e517da,4a9e8064087a,9cff35e038eb",
+    "by_modality": {
+      "synthetic_rgb": 1,
+      "n/a": 2
+    },
+    "by_scenario": {
+      "fatigue": 1,
+      "n/a": 2
+>>>>>>> a7f67a7ee9a7ba0ad2ec29d0d097b24d5669a5cd
     },
     "by_annotator": "n/a (set annotator_id in assignments.csv)"
   },
   "units_checked": {
+<<<<<<< HEAD
     "clips": 1,
     "state_frames": 480,
     "state_frames_visible": 480,
@@ -59,12 +71,35 @@
   "by_rule": {
     "EVENT_DURATION": 1,
     "VISIBILITY_MIN": 1
+=======
+    "clips": 2,
+    "state_frames": 960,
+    "state_frames_visible": 949,
+    "state_frames_unknown_any": 54,
+    "events": 3,
+    "events_confirmed": 2,
+    "events_pending": 1,
+    "landmark_images": 8,
+    "landmark_faces": 8,
+    "landmark_points": 400
+  },
+  "flags_total": 3,
+  "by_severity": {
+    "blocker": 0,
+    "error": 0,
+    "review": 3
+  },
+  "by_rule": {
+    "EVENT_DURATION": 1,
+    "VISIBILITY_MIN": 2
+>>>>>>> a7f67a7ee9a7ba0ad2ec29d0d097b24d5669a5cd
   },
   "by_rule_severity": {
     "EVENT_DURATION": {
       "review": 1
     },
     "VISIBILITY_MIN": {
+<<<<<<< HEAD
       "review": 1
     }
   },
@@ -76,6 +111,22 @@
   },
   "by_scenario": {
     "occlusion": 2
+=======
+      "review": 2
+    }
+  },
+  "by_clip": {
+    "g03-c1": 1,
+    "g03-c2r": 2
+  },
+  "by_modality": {
+    "synthetic_rgb": 1,
+    "n/a": 2
+  },
+  "by_scenario": {
+    "fatigue": 1,
+    "n/a": 2
+>>>>>>> a7f67a7ee9a7ba0ad2ec29d0d097b24d5669a5cd
   },
   "confirmed_errors": 0,
   "blockers": 0,

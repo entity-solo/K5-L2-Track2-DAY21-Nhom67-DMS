@@ -1,5 +1,6 @@
 {
   "clips": {
+<<<<<<< HEAD
     "g03-c3": {
       "frames": 480,
       "observed": 480,
@@ -10,23 +11,79 @@
       "segments": [
         [
           1,
+=======
+    "g03-c1": {
+      "frames": 480,
+      "observed": 480,
+      "exports": [
+        "day21-g03-state-g03-c1.zip!annotations.xml"
+      ],
+      "task_id": 42,
+      "segments": [
+        [
+          36,
+>>>>>>> a7f67a7ee9a7ba0ad2ec29d0d097b24d5669a5cd
           0,
           479
         ]
       ],
       "driver_id": "drv-g03",
       "modality": "synthetic_rgb",
+<<<<<<< HEAD
       "scenario_tags": "occlusion"
+=======
+      "scenario_tags": "fatigue"
+    },
+    "g03-c2": {
+      "frames": 480,
+      "observed": 469,
+      "exports": [
+        "day21-g03-state-g03-c2.zip!annotations.xml"
+      ],
+      "task_id": 20,
+      "segments": [
+        [
+          20,
+          0,
+          479
+        ]
+      ],
+      "driver_id": "drv-g03",
+      "modality": "simulated_gray",
+      "scenario_tags": "distraction"
+>>>>>>> a7f67a7ee9a7ba0ad2ec29d0d097b24d5669a5cd
     }
   },
   "image_tasks": [
     {
+<<<<<<< HEAD
       "source": "day21-g03-landmark-g03-c3.zip!annotations.xml",
       "task_id": 2,
       "job_id": null,
       "segments": [
         [
           2,
+=======
+      "source": "day21-g03-landmark-g03-c1.zip!annotations.xml",
+      "task_id": 43,
+      "job_id": null,
+      "segments": [
+        [
+          37,
+          0,
+          3
+        ]
+      ],
+      "images": 4
+    },
+    {
+      "source": "day21-g03-landmark-g03-c2.zip!annotations.xml",
+      "task_id": 21,
+      "job_id": null,
+      "segments": [
+        [
+          21,
+>>>>>>> a7f67a7ee9a7ba0ad2ec29d0d097b24d5669a5cd
           0,
           3
         ]
@@ -36,11 +93,16 @@
   ],
   "tool": "dms_lab 1.1.0",
   "guideline_version": "dms-lab-v1.1",
+<<<<<<< HEAD
   "config": "C:\\Users\\dell\\Desktop\\day21\\K5-L2-Track2-DAY21-Nhom67-DMS\\config\\lab.yaml",
+=======
+  "config": "C:\\Users\\hanng\\K5-L2-Track2-DAY21-Nhom67-DMS\\config\\lab.yaml",
+>>>>>>> a7f67a7ee9a7ba0ad2ec29d0d097b24d5669a5cd
   "schema_sha256": {
     "taxonomy": "8479d7c145e683ff9c68848854a6c9dd02a03fb5d264261198bdc99b91d89ae4",
     "skeleton": "30bd53afe26e0d5a561c78eadfc644ae2260d55d114206274db8500d66629d52"
   },
+<<<<<<< HEAD
   "manifest_dir": "C:\\Users\\dell\\Desktop\\day21\\K5-L2-Track2-DAY21-Nhom67-DMS\\data\\manifests",
   "manifest_sha256": {
     "clips.csv": "1cd8a9d3deb2aafb4f824fced733ccd016876136869fb5a1b53158a1823c6c28",
@@ -55,18 +117,67 @@
       "task_id": 2,
       "job_id": null,
       "task_name": "day21-g03-landmark-g03-c3",
+=======
+  "manifest_dir": "C:\\Users\\hanng\\K5-L2-Track2-DAY21-Nhom67-DMS\\data\\manifests",
+  "manifest_sha256": {
+    "clips.csv": "1cd8a9d3deb2aafb4f824fced733ccd016876136869fb5a1b53158a1823c6c28",
+    "frame_map.csv": "99b58bdaeb6ae9aa7a081198b1b4b20ce09d27dc66cf920b90c65c7ed3db7a61",
+    "assignments.csv": "8beffc40131256690b0983fdfcfc1843846b22936cb99ef4e8547a59c07ba8c0"
+  },
+  "inputs": [
+    {
+      "source": "day21-g03-landmark-g03-c1.zip!annotations.xml",
+      "sha256": "4a9e8064087a8a56756fc8d1f5507d62aa5e9faa65871cabdeefe43ac6f454e0",
+      "kind": "images",
+      "task_id": 43,
+      "job_id": null,
+      "task_name": "day21-g03-landmark-g03-c1",
+>>>>>>> a7f67a7ee9a7ba0ad2ec29d0d097b24d5669a5cd
       "frames": [
         0,
         3
       ]
     },
     {
+<<<<<<< HEAD
       "source": "day21-g03-state-g03-c3.zip!annotations.xml",
       "sha256": "4cf8043079473e0466e35e2408a57537d425a8bf0b8bbb050f4602cdd4b6443f",
       "kind": "video",
       "task_id": 1,
       "job_id": null,
       "task_name": "day21-g03-state-g03-c3",
+=======
+      "source": "day21-g03-landmark-g03-c2.zip!annotations.xml",
+      "sha256": "37abf5e517daa824766172e86ab2369356b5b3b9ebb2f8bd13c190f4e9b70f93",
+      "kind": "images",
+      "task_id": 21,
+      "job_id": null,
+      "task_name": "day21-g03-landmark-g03-c2",
+      "frames": [
+        0,
+        3
+      ]
+    },
+    {
+      "source": "day21-g03-state-g03-c1.zip!annotations.xml",
+      "sha256": "9cff35e038ebb71c9a831a321cd44b6274eea5d3c6976ea8b8ebefa20d32bb26",
+      "kind": "video",
+      "task_id": 42,
+      "job_id": null,
+      "task_name": "day21-g03-state-g03-c1",
+      "frames": [
+        0,
+        479
+      ]
+    },
+    {
+      "source": "day21-g03-state-g03-c2.zip!annotations.xml",
+      "sha256": "1510d0eec4911aa865539730f8b3473eeaaaa07449ac0fd4dced8700ad694d91",
+      "kind": "video",
+      "task_id": 20,
+      "job_id": null,
+      "task_name": "day21-g03-state-g03-c2",
+>>>>>>> a7f67a7ee9a7ba0ad2ec29d0d097b24d5669a5cd
       "frames": [
         0,
         479
@@ -74,17 +185,26 @@
     }
   ],
   "counts": {
+<<<<<<< HEAD
     "states": 480,
     "events": 2,
     "unknown": 14,
     "landmarks": 200,
     "faces": 4
+=======
+    "states": 960,
+    "events": 3,
+    "unknown": 6,
+    "landmarks": 400,
+    "faces": 8
+>>>>>>> a7f67a7ee9a7ba0ad2ec29d0d097b24d5669a5cd
   },
   "issues": [],
   "blocked": false,
   "raw_exports_modified": false,
   "not_exported": {
     "clips": [
+<<<<<<< HEAD
       "g03-c1",
       "g03-c2"
     ],
@@ -97,6 +217,15 @@
       "g03-c2_f00216.png",
       "g03-c2_f00261.png",
       "g03-c2r_lapa_11895262983_1.jpg"
+=======
+      "g03-c3"
+    ],
+    "images": [
+      "g03-c3_f00178.png",
+      "g03-c3_f00233.png",
+      "g03-c3_f00319.png",
+      "g03-c3r_lapa_6590115311_3.jpg"
+>>>>>>> a7f67a7ee9a7ba0ad2ec29d0d097b24d5669a5cd
     ]
   }
 }
