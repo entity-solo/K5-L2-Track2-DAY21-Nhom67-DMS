@@ -1,0 +1,12 @@
+# Lần 1 — trước khi sửa (exports/before)
+layers:
+  - {name: A_state_frames, sample_n: 1429, confirmed_errors: 1}
+  - {name: A_landmark_points, sample_n: 558, confirmed_errors: 4}
+  - {name: B_events, sample_n: 4, confirmed_errors: 3}
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: false
+notes:
+  - "reference: c1 đã có bản gán độc lập c1-r2; c2/c3 đối chiếu guideline + review log"

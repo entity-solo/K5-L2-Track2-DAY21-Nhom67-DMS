@@ -1,54 +1,54 @@
 layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
-A,A1,g03-c1,,,,,,,1cd8a9d3deb2
-A,A2,g03-c1,,,,,,,1cd8a9d3deb2
-A,A3,g03-c1,,,,,,,1cd8a9d3deb2
-A,A4,g03-c1,,,,,,,1cd8a9d3deb2
-A,A5,g03-c1,,,,,,,1cd8a9d3deb2
-A,A6,g03-c1,,,,,,,1cd8a9d3deb2
-A,A7,g03-c1,,,,,,,1cd8a9d3deb2
-A,A8,g03-c1,,,,,,,1cd8a9d3deb2
-B,B1,g03-c1,,,,,,,1cd8a9d3deb2
-B,B2,g03-c1,,,,,,,1cd8a9d3deb2
-B,B3,g03-c1,,,,,,,1cd8a9d3deb2
-B,B4,g03-c1,,,,,,,1cd8a9d3deb2
-B,B5,g03-c1,,,,,,,1cd8a9d3deb2
-B,B6,g03-c1,,,,,,,1cd8a9d3deb2
-B,B7,g03-c1,,,,,,,1cd8a9d3deb2
-A,A6,g03-c1r,,,,,,,1cd8a9d3deb2
-A,A7,g03-c1r,,,,,,,1cd8a9d3deb2
-A,A8,g03-c1r,,,,,,,1cd8a9d3deb2
-A,A1,g03-c2,,,,,,,1cd8a9d3deb2
-A,A2,g03-c2,,,,,,,1cd8a9d3deb2
-A,A3,g03-c2,,,,,,,1cd8a9d3deb2
-A,A4,g03-c2,,,,,,,1cd8a9d3deb2
-A,A5,g03-c2,,,,,,,1cd8a9d3deb2
-A,A6,g03-c2,,,,,,,1cd8a9d3deb2
-A,A7,g03-c2,,,,,,,1cd8a9d3deb2
-A,A8,g03-c2,,,,,,,1cd8a9d3deb2
-B,B1,g03-c2,,,,,,,1cd8a9d3deb2
-B,B2,g03-c2,,,,,,,1cd8a9d3deb2
-B,B3,g03-c2,,,,,,,1cd8a9d3deb2
-B,B4,g03-c2,,,,,,,1cd8a9d3deb2
-B,B5,g03-c2,,,,,,,1cd8a9d3deb2
-B,B6,g03-c2,,,,,,,1cd8a9d3deb2
-B,B7,g03-c2,,,,,,,1cd8a9d3deb2
-A,A6,g03-c2r,,,,,,,1cd8a9d3deb2
-A,A7,g03-c2r,,,,,,,1cd8a9d3deb2
-A,A8,g03-c2r,,,,,,,1cd8a9d3deb2
+A,A1,g03-c1,,pass,,480/480 frame state rows; 0 SCHEMA_ENUM/MISSING_FIELD in reports/after,A,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c1,,pass,EYE_AGGREGATE_MISMATCH-bcd9e005be,"eye=aggregate(eye_left,eye_right) verified; mismatch 7-16 fixed in job 36",A,2026-12-07,1cd8a9d3deb2
+A,A3,g03-c1,,pass,,no glasses/mask; occlusion handled; unknown+reason where needed,A,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c1,,pass,,modality=synthetic_rgb in clips.csv; no gray-as-NIR,A,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c1,,pass,EVENT_DURATION-e86fe7f212,review_reason=partial_event set at 466-479; can_review=true,A,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c1,,pass,BAD_GROUP-eef6810b44;BAD_GROUP-66e1a87512;BAD_GROUP-57f656d5e1,"3 synthetic images: 50/50 IDs, 7 clusters, group 1-3",A,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c1,,pass,,overlay f00028/f00081/f00191; 0 INVALID_COORD,A,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c1,,pass,,"role=driver, driver_id=drv-g03, face_uid=g03-c1-drv, perm-synth-0001",A,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c1,,pass,,eyes_closed 18-33 & 466-479 inside 0-479,A,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c1,,pass,,eyes_closed 16f>=16 true; 15f/3f false; yawn 29f<30 false,A,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c1,,pass,,start true at 18/466; end+1 false at 34/480,A,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c1,,pass,,3 EVENT_STATE_CONFLICT fixed; 0 missed/extra,A,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c1,,pass,,0 EVENT_OVERLAP,A,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c1,,pass,EVENT_DURATION-e86fe7f212,partial_end 466-479 reviewed false_positive (clip boundary),A,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c1,,pass,,events.csv matches export; dms-lab-v1.1,A,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c1r,,pass,BAD_GROUP-b132251fd5,LaPa 50/50 IDs incl. eyebrows p0-9; 7 clusters; group 4,A,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c1r,,pass,,"central female face (740,800); overlay verified",A,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c1r,,pass,,"role=driver, face_uid=g03-c1r-drv, LaPa teaching licence",A,2026-12-07,1cd8a9d3deb2
+A,A1,g03-c2,,pass,,480/480 rows; 0 errors in reports/after,B,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c2,,pass,,eye aggregate verified; 0 EYE_AGGREGATE_MISMATCH,B,2026-12-07,1cd8a9d3deb2
+A,A3,g03-c2,,pass,,occlusion handled; unknown+reason where needed,B,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c2,,pass,,modality=simulated_gray recorded honestly (not NIR),B,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c2,,pass,,review flags + reason set for c2r eyebrows,B,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c2,,pass,,4 images x 50 IDs = 200; 7 clusters; group 1-4,B,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c2,,pass,,overlay verified; 0 INVALID_COORD,B,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c2,,pass,,"role=driver, driver_id=drv-g03, face_uid=g03-c2-drv / g03-c2r-drv",B,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c2,,pass,,events inside 0-479; 11 frames outside 53-63 marked outside,B,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c2,,pass,,thresholds checked; no EVENT_DURATION for c2,B,2026-12-07,1cd8a9d3deb2
+B,B3,g03-c2,,pass,,boundaries within 3 frames,B,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c2,,pass,,0 EVENT_STATE_CONFLICT; 0 missed/extra,B,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c2,,pass,,0 EVENT_OVERLAP,B,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c2,,pass,,outside 53-63 + unknown reasons recorded,B,2026-12-07,1cd8a9d3deb2
+B,B7,g03-c2,,pass,,events.csv matches export; dms-lab-v1.1,B,2026-12-07,1cd8a9d3deb2
+A,A6,g03-c2r,,pass,VISIBILITY_MIN-45d258704e;VISIBILITY_MIN-f8e34d69b5,"LaPa 50/50; eyebrows p0-9 occluded/hair, visibility_reason=hair; false_positive",B,2026-12-07,1cd8a9d3deb2
+A,A7,g03-c2r,,pass,,central face overlay verified,B,2026-12-07,1cd8a9d3deb2
+A,A8,g03-c2r,,pass,,"role=driver, face_uid=g03-c2r-drv, LaPa teaching licence",B,2026-12-07,1cd8a9d3deb2
 A,A1,g03-c3,all,pass,,"480 frames valid enums, 0 SCHEMA_ENUM/MISSING_FIELD",C,2026-12-07,1cd8a9d3deb2
-A,A2,g03-c3,all,pass,,"eye_left/right/eye aggregate verified (124/125..139/140..141)",C,2026-12-07,1cd8a9d3deb2
+A,A2,g03-c3,all,pass,,eye_left/right/eye aggregate verified (124/125..139/140..141),C,2026-12-07,1cd8a9d3deb2
 A,A3,g03-c3,all,pass,,"hand 174..192, sunglasses 228..254, mask 296..329 & 360..394 -> occluded/unknown",C,2026-12-07,1cd8a9d3deb2
-A,A4,g03-c3,all,pass,,"modality=synthetic_rgb in clips.csv",C,2026-12-07,1cd8a9d3deb2
-A,A5,g03-c3,all,pass,,"review_reason (blur/occlusion/partial_event) + can_review=true set",C,2026-12-07,1cd8a9d3deb2
+A,A4,g03-c3,all,pass,,modality=synthetic_rgb in clips.csv,C,2026-12-07,1cd8a9d3deb2
+A,A5,g03-c3,all,pass,,review_reason (blur/occlusion/partial_event) + can_review=true set,C,2026-12-07,1cd8a9d3deb2
 A,A6,g03-c3,all,pass,VISIBILITY_MIN-9db7998239,"3 synthetic anchors x 50 IDs, same group_id=1; f00178 mattrai occluded(hand)",C,2026-12-07,1cd8a9d3deb2
 A,A7,g03-c3,all,pass,,"visual overlay verified on f00178, f00233, f00319",C,2026-12-07,1cd8a9d3deb2
 A,A8,g03-c3,all,pass,,"role=driver, driver_id=drv-g03, face_uid=g03-c3-drv, perm-synth-0001",C,2026-12-07,1cd8a9d3deb2
-B,B1,g03-c3,all,pass,,"events inside 0..479 visible frames",C,2026-12-07,1cd8a9d3deb2
-B,B2,g03-c3,all,pass,EVENT_DURATION-bdbab9a9af,"yawn 55..84 (30f confirmed); closure 125..139 (15f<16f false); end 472..479 (8f pending)",C,2026-12-07,1cd8a9d3deb2
+B,B1,g03-c3,all,pass,,events inside 0..479 visible frames,C,2026-12-07,1cd8a9d3deb2
+B,B2,g03-c3,all,pass,EVENT_DURATION-bdbab9a9af,yawn 55..84 (30f confirmed); closure 125..139 (15f<16f false); end 472..479 (8f pending),C,2026-12-07,1cd8a9d3deb2
 B,B3,g03-c3,all,pass,,"start true at 55/472, false at 85",C,2026-12-07,1cd8a9d3deb2
-B,B4,g03-c3,all,pass,,"0 EVENT_STATE_CONFLICT",C,2026-12-07,1cd8a9d3deb2
-B,B5,g03-c3,all,pass,,"0 EVENT_OVERLAP",C,2026-12-07,1cd8a9d3deb2
-B,B6,g03-c3,all,pass,EVENT_DURATION-bdbab9a9af,"unknown under blur/occlusion; partial_end=1 pending at 472..479",C,2026-12-07,1cd8a9d3deb2
+B,B4,g03-c3,all,pass,,0 EVENT_STATE_CONFLICT,C,2026-12-07,1cd8a9d3deb2
+B,B5,g03-c3,all,pass,,0 EVENT_OVERLAP,C,2026-12-07,1cd8a9d3deb2
+B,B6,g03-c3,all,pass,EVENT_DURATION-bdbab9a9af,unknown under blur/occlusion; partial_end=1 pending at 472..479,C,2026-12-07,1cd8a9d3deb2
 B,B7,g03-c3,all,pass,,"events.csv consistent with exports, dms-lab-v1.1",C,2026-12-07,1cd8a9d3deb2
 A,A6,g03-c3r,all,pass,,"g03-c3r_lapa_6590115311_3.jpg: 7 clusters, 50 IDs visible, group_id=1",C,2026-12-07,1cd8a9d3deb2
 A,A7,g03-c3r,all,pass,,"visual overlay verified on central face (296, 393)",C,2026-12-07,1cd8a9d3deb2

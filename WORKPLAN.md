@@ -121,21 +121,24 @@ Theo [CHECKPOINTS.md](CHECKPOINTS.md): `0 FAIL` + `[PASS] CVAT auth` → đủ 6
 | Preflight | 29 check, 0 FAIL, 1 WARN (CVAT 2.83.1 so với bản lab 2.75.1) |
 | c1 state (task 42) | Sửa 4 lỗi: `eye` 7–16, `yawn` 68–154 → 126–154 (29 frame < 30 nên `yawn_event=false`), `eyes_closed_event` 0–17 = false, 466–479 = true + `review_reason=partial_event`; check: **0 error**, 1 review pending |
 | c1 landmark (task 43) | 4 ảnh × 50/50 điểm = 200; 4 face box `role=driver`; `face_uid` `g03-c1-drv` (3 ảnh) / `g03-c1r-drv` (LaPa); group face + 7 skeleton = 1–4; **0 error** |
-| ZIP c1 | `exports/before` + `exports/after`, đã bỏ email/username, chỉ có `annotations.xml` |
-| ZIP c2 | B đã push (commit `9c2de2b`); đã gộp vào `submission/exports/before|after` và làm sạch PII |
-| Gộp c1 + c2 | before: 10 flag (8 error + 2 review) → after: **0 error, 3 review** (1 `EVENT_DURATION` pending c1, 2 `VISIBILITY_MIN` c2 đã triage `false_positive`) |
-| ZIP `c1-r2` (D) | D đã push 2 ZIP vào `submission/exports/overlap/`; đã làm sạch PII; normalize: 480 state, 2 event, 150 landmark, 3 face; check: **0 error, 1 review** (`EVENT_DURATION` pending, giống A) |
-| `compare --intersect` | `qc/agreement.json`: event F1 **1.0**; landmark **150/150**, NME **0.0060**; state eye **1.0**, head **1.0**, gaze **1.0**, mouth **0.9396**; `frame_error_rate=16.04%` (77/480, chủ yếu 48 frame `gaze=unknown` của A + 29 frame A gọi `yawn`, D gọi `other_open`) |
-| `submission/` | `manifest/`, `normalized/` (960 state, 3 event, 400 landmark, 8 face), `qc/before/`, `qc/after/`, `qc/agreement.json`, `qc/review_log.csv` (11 dòng, 5 rule, đủ decision + evidence) |
+| c2 (B) | 480 frame; 11 frame 53–63 `outside`; 2 `VISIBILITY_MIN` ở ảnh LaPa đã triage `false_positive` |
+| c3 (C) | 480 frame; blur 21–29, tay 174–192, kính 228–254, khẩu trang 296–329/360–394; ngáp 55–84 = 30 frame; closure 125–139 = 15 frame (false); closure 472–479 = 8 frame (pending); 0 error, 2 review |
+| ZIP | Đủ **6 before + 6 after + 2 overlap**, chỉ có `annotations.xml`, không email/tên thật |
+| Gộp 3 clip | **1440 state, 5 event, 600 landmark, 12 face**; before 12 flag (8 error + 4 review) → after **0 error, 5 review** |
+| `compare --intersect` | `qc/agreement.json`: event F1 **1.0**; landmark **150/150**, NME **0.0060**; eye/head **1.0**, gaze **1.0** (432 frame), mouth **0.9396**; `frame_error_rate=16.04%` (77/480, do 48 frame `gaze=unknown` + 29 frame `yawn` vs `other_open`) |
+| Review log | **15 dòng**, 6 rule: 8 `fixed`, 5 `false_positive`, 2 `resolved` (phân xử A vs D); đủ decision + evidence |
+| QC | `qc_input_before/after.yaml`, `qc_form.csv` (54 dòng), `qc_summary.json`: before **Rework (batch)** → after **Release** |
+| `submission/` | `manifest/`, `normalized/` (1440/5/600/12), `qc/before|after/`, `agreement.json`, `review_log.csv`, `qc_form.csv`, `qc_summary.json`, `qc_input_*.yaml`, `README.md`, `report.md` |
 
-### Còn thiếu
+### Ghi chú xử lý
 
-| Hạng mục | Trạng thái | Phụ trách |
-|---|---|---|
-| 2 ZIP c3 (`state` + `landmark`) | **thiếu** — máy/CVAT local không có task c3 | C |
-| Phân xử A vs D | chờ B: 29 frame `yawn` vs `other_open`, 48 frame `gaze=unknown` vs `road`; ghi quyết định vào `qc/review_log.csv` | B |
-| `qc_input_before/after.yaml`, `qc_form.csv`, `qc_summary.json` | chờ đủ c3 | C + B |
-| `report.md`, `submission/README.md` | **đã viết** (chỉ dùng mã A/B/C/D; số liệu c1+c2+D; sẽ cập nhật c3 sau khi C gửi) | A |
-| Tag `day21-submission` | **chưa tạo** — tag là bản chấm, chỉ tag khi đủ 6+6+2 ZIP và QC xong | A |
+- C push c3 nhưng `submission/normalized/`, `submission/qc/before|after/` và `submission/manifest/frame_map.csv` còn nguyên marker conflict `<<<<<<<`/`=======`/`>>>>>>>`. A đã chạy lại `normalize`/`check`/`compare` từ 14 ZIP sạch và thay toàn bộ các tệp này.
+- `frame_map.csv` trong `submission/manifest/` được copy lại từ `data/manifests/` (bản C push bị conflict, 1942 dòng thay vì 1452).
+- Repo public chỉ dùng mã A/B/C/D; không có họ tên/MSSV trong tệp được track.
 
-**Lưu ý:** `submission/normalized/` và `submission/qc/before|after/` hiện chỉ phản ánh c1 + c2; phải chạy lại `normalize`/`check` sau khi C gửi c3. Không tạo tag trước khi đủ dữ liệu.
+### Còn lại
+
+| Hạng mục | Trạng thái |
+|---|---|
+| Tag `day21-submission` | Tạo ở commit cuối cùng sau khi kiểm tra 14 ZIP + QC |
+| Nộp LMS | Nhóm trưởng dán link fork public kèm tag |

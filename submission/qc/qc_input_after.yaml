@@ -1,0 +1,13 @@
+# Sau khi sửa (exports/after)
+layers:
+  - {name: A_state_frames, sample_n: 1429, confirmed_errors: 0}
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 0}
+  - {name: B_events, sample_n: 5, confirmed_errors: 0}
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: true
+notes:
+  - "5 review flag đã phân xử: 2 EVENT_DURATION pending ở cuối clip (false_positive), 3 VISIBILITY_MIN occluded có reason (false_positive)"
+  - "agreement với c1-r2: event F1 1.0, landmark 150/150 NME 0.0060, gaze 1.0 trên 432 frame so sánh được"
