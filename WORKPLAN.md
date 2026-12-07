@@ -1,7 +1,7 @@
 # Phân công Day 21 — DMS (nhóm 4 người)
 
 Repo nhóm: `K5-L2-Track2-DAY21-Nhom67-DMS` · Lớp L2 · Nhóm 67
-Dùng **mã thành viên A/B/C/D** trong repo public, không ghi tên thật hay handle cá nhân.
+Dùng **mã thành viên A/B/C/D** trong repo public, không ghi tên thật; username GitHub chỉ để phối hợp trong nhóm.
 
 ## 0. Gói dữ liệu `day21-g03-package.zip`
 
@@ -31,12 +31,14 @@ Anchor tổng hợp (3 ảnh/clip, đều là ca khó): c1 `f00028` (mắt nhắ
 
 ## 1. Vai và việc
 
-| Mã | Vai chính | Việc cụ thể | Sản phẩm bàn giao |
-|---|---|---|---|
-| **A** | Annotator c1 + Report/Submission lead | Gán state + landmark c1 (3 ảnh tổng hợp + 1 ảnh LaPa); sửa flag của c1; viết `report.md`, `submission/README.md`; commit + tag `day21-submission` | 2 ZIP c1 (`before`/`after`), `report.md`, `submission/README.md`, tag |
-| **B** | Annotator c2 + Reviewer/Adjudicator | Gán c2; mở `report.html`, tạo `qc/review_log.csv`, triage flag cả 3 clip; phân xử bất đồng A vs D | 2 ZIP c2, `qc/review_log.csv` (≥3 dòng đủ decision + evidence), ghi chú phân xử |
-| **C** | Annotator c3 + Data engineer/QC | Gán c3; gom 6 ZIP, chạy `normalize`/`check`, `compare --intersect`; viết `qc_input_before/after.yaml`, `qc_summary.json`, `qc_form.csv` | 2 ZIP c3, `work/*`, `reports/*`, `qc/*` |
-| **D** | Annotator độc lập c1 + QC support | Tạo task `-r2`, gán c1 lần 2 (video + 3 ảnh tổng hợp), **không xem bài A**; hỗ trợ C kiểm ZIP/ảnh LaPa và làm evidence | 2 ZIP `-r2` trong `exports/overlap/` |
+| Mã | Tài khoản GitHub | Vai chính | Việc cụ thể | Sản phẩm bàn giao |
+|---|---|---|---|---|
+| **A** | `@entity-solo` | Annotator c1 + Report/Submission lead | Gán state + landmark c1 (3 ảnh tổng hợp + 1 ảnh LaPa); sửa flag của c1; viết `report.md`, `submission/README.md`; commit + tag `day21-submission` | 2 ZIP c1 (`before`/`after`), `report.md`, `submission/README.md`, tag |
+| **B** | `@letuananhcntt05-star` | Annotator c2 + Reviewer/Adjudicator | Gán c2; mở `report.html`, tạo `qc/review_log.csv`, triage flag cả 3 clip; phân xử bất đồng A vs D | 2 ZIP c2, `qc/review_log.csv` (≥3 dòng đủ decision + evidence), ghi chú phân xử |
+| **C** | `@nmduc2504` | Annotator c3 + Data engineer/QC | Gán c3; gom 6 ZIP, chạy `normalize`/`check`, `compare --intersect`; viết `qc_input_before/after.yaml`, `qc_summary.json`, `qc_form.csv` | 2 ZIP c3, `work/*`, `reports/*`, `qc/*` |
+| **D** | `@HoaNguyen1903` | Annotator độc lập c1 + QC support | Tạo task `-r2`, gán c1 lần 2 (video + 3 ảnh tổng hợp), **không xem bài A**; hỗ trợ C kiểm ZIP/ảnh LaPa và làm evidence | 2 ZIP `-r2` trong `exports/overlap/` |
+
+A là chủ repo, phụ trách commit/tag/push và nộp LMS. Nếu nhóm đổi vai, sửa bảng này rồi báo cả nhóm.
 
 Quy tắc cứng: **D không mở task của A** cho tới khi `compare --intersect` chạy xong (mục "độc lập + phân xử", 8 điểm).
 
