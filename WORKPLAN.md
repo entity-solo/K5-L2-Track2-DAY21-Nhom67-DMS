@@ -109,3 +109,32 @@ Trước khi commit: kiểm ZIP chỉ có annotations, bỏ email/tên thật tr
 ## 6. Mốc tự kiểm
 
 Theo [CHECKPOINTS.md](CHECKPOINTS.md): `0 FAIL` + `[PASS] CVAT auth` → đủ 6 ZIP trước → `reports/before/` đủ 3 clip + 12 ảnh → ≥3 dòng review có quyết định và bằng chứng → `qc/agreement.json` chỉ đo c1 và ảnh chung → tag trỏ đúng commit đã nộp.
+
+## 7. Tình trạng repo — cập nhật 07/12/2026
+
+**Commit hiện tại:** `a38d1c3` trên `main`, đã push, working tree sạch.
+
+### Đã xong
+
+| Hạng mục | Kết quả |
+|---|---|
+| Preflight | 29 check, 0 FAIL, 1 WARN (CVAT 2.83.1 so với bản lab 2.75.1) |
+| c1 state (task 42) | Sửa 4 lỗi: `eye` 7–16, `yawn` 68–154 → 126–154 (29 frame < 30 nên `yawn_event=false`), `eyes_closed_event` 0–17 = false, 466–479 = true + `review_reason=partial_event`; check: **0 error**, 1 review pending |
+| c1 landmark (task 43) | 4 ảnh × 50/50 điểm = 200; 4 face box `role=driver`; `face_uid` `g03-c1-drv` (3 ảnh) / `g03-c1r-drv` (LaPa); group face + 7 skeleton = 1–4; **0 error** |
+| ZIP c1 | `exports/before` + `exports/after`, đã bỏ email/username, chỉ có `annotations.xml` |
+| ZIP c2 | B đã push (commit `9c2de2b`); đã gộp vào `submission/exports/before|after` và làm sạch PII |
+| Gộp c1 + c2 | before: 10 flag (8 error + 2 review) → after: **0 error, 3 review** (1 `EVENT_DURATION` pending c1, 2 `VISIBILITY_MIN` c2 đã triage `false_positive`) |
+| `submission/` | `manifest/`, `normalized/` (960 state, 3 event, 400 landmark, 8 face), `qc/before/`, `qc/after/`, `qc/review_log.csv` (11 dòng, 5 rule, đủ decision + evidence) |
+
+### Còn thiếu
+
+| Hạng mục | Trạng thái | Phụ trách |
+|---|---|---|
+| 2 ZIP c3 (`state` + `landmark`) | **thiếu** — máy/CVAT local không có task c3 | C |
+| 2 ZIP `c1-r2` (`overlap`) | **thiếu** | D |
+| `compare --intersect` → `qc/agreement.json` | chờ ZIP overlap | C |
+| `qc_input_before/after.yaml`, `qc_form.csv`, `qc_summary.json` | chờ đủ c3 + r2 | C + B |
+| `report.md`, `submission/README.md` | chưa viết (sẽ dùng số liệu sau khi gộp đủ) | A |
+| Tag `day21-submission` | **chưa tạo** — tag là bản chấm, chỉ tag khi đủ 6+6+2 ZIP và QC xong | A |
+
+**Lưu ý:** `submission/normalized/` và `submission/qc/before|after/` hiện chỉ phản ánh c1 + c2; phải chạy lại `normalize`/`check` sau khi C gửi c3. Không tạo tag trước khi đủ dữ liệu.
