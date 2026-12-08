@@ -110,7 +110,7 @@ Trước khi commit: kiểm ZIP chỉ có annotations, bỏ email/tên thật tr
 
 Theo [CHECKPOINTS.md](CHECKPOINTS.md): `0 FAIL` + `[PASS] CVAT auth` → đủ 6 ZIP trước → `reports/before/` đủ 3 clip + 12 ảnh → ≥3 dòng review có quyết định và bằng chứng → `qc/agreement.json` chỉ đo c1 và ảnh chung → tag trỏ đúng commit đã nộp.
 
-## 7. Tình trạng repo — cập nhật 07/12/2026
+## 7. Tình trạng repo — cập nhật 08/12/2026
 
 **Trạng thái:** `main` đã push; commit mới nhất xem `git log -1`. Working tree sạch sau mỗi lần cập nhật.
 
@@ -140,5 +140,12 @@ Theo [CHECKPOINTS.md](CHECKPOINTS.md): `0 FAIL` + `[PASS] CVAT auth` → đủ 6
 
 | Hạng mục | Trạng thái |
 |---|---|
-| Tag `day21-submission` | Tạo ở commit cuối cùng sau khi kiểm tra 14 ZIP + QC |
+| Tag `day21-submission` | Đã tạo và push, trỏ `f5a1b67`. Commit sau đó (bổ sung review log/report) chỉ vào bài nộp nếu nhóm trưởng dời tag |
 | Nộp LMS | Nhóm trưởng dán link fork public kèm tag |
+
+### B kiểm lại bài nộp (08/12/2026)
+
+- Chạy lại `normalize` → `check` → `compare --intersect` từ 14 ZIP trong `submission/exports/`: `states/landmarks/events/faces/unknown.csv`, `qc/before|after/issues.csv` khớp byte với bản đã commit; `agreement.json` chỉ khác đường dẫn `reference`/`prediction`.
+- 14 ZIP chỉ chứa `annotations.xml`; `<owner>` rỗng hoặc `redacted`, không có email.
+- Toàn bộ 12 flag before và 5 flag after đều có dòng trong `review_log.csv`; đã điền `job_id`/`review_url` cho 4 dòng còn trống (c3 lấy task/job từ ZIP của C, ADJ dùng job 36 của c1).
+- `report.md`: viết đầy đủ đoạn ca khó c2 (phone 99–128 = 30 frame, cúi đầu không điện thoại 206–230 → `gaze=other`, liếc 2 bên, chớp 5 frame, `outside` 53–63, lông mày LaPa bị tóc che).

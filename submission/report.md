@@ -15,7 +15,7 @@ Dữ liệu cuối: **3 clip video × 480 frame = 1440 state frame**, **5 event*
 
 **c3 (C).** Blur 21–29; tay che mắt 174–192; kính râm 228–254; khẩu trang 296–329 và 360–394 — các vùng này để `occluded`/`unknown` kèm `review_reason`. Ngáp 55–84 = 30 frame nên `yawn_event=true`; closure 125–139 = 15 frame < 16 nên `false`; closure 472–479 = 8 frame sát cuối clip nên `pending`. Ảnh `g03-c3r` (LaPa) gán mặt trung tâm, đủ 50 điểm.
 
-**c2 (B).** 11 frame 53–63 nằm ngoài khung hình, ghi `outside`; hai lông mày trong ảnh LaPa bị tóc che, giữ `occluded` + `visibility_reason=hair`.
+**c2 (B).** Clip distraction, modality `simulated_gray` (ảnh xám mô phỏng, không gọi là NIR). Điện thoại xuất hiện 99–128 = **30 frame = 1 s**, vừa đủ ngưỡng nên `gaze=phone`, `head=down`, `phone_event=true` (event `confirmed`). Đoạn cúi đầu 206–230 (anchor `f00216`) không có điện thoại nên gán `gaze=other`, không gán `phone`. Liếc 2 bên 253–280 (`left`) và 305–321 (`right`) gán `gaze=side`. Chớp mắt 352–356 chỉ 5 frame nhắm (< 16), không tạo `eyes_closed_event`. 11 frame 53–63 mặt ra khỏi khung hình nên ghi `outside`, các thuộc tính để `unknown`. Ảnh LaPa `g03-c2r` có hai lông mày bị tóc che: giữ `occluded` + `visibility_reason=hair`. Hai cờ `VISIBILITY_MIN` ở đây được ghi `false_positive`.
 
 ## 3. Số liệu trước / sau
 
